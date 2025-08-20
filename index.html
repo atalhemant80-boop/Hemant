@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ishq • प्यार की डायरी</title>
+  <meta name="description" content="Ishq: प्यार, शायरी, कहानियाँ और दिल की बातें। आपकी अपनी डायरी।">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    /* --- Website Design --- */
+    :root {
+      --rose: #C2185B;      /* Main Pink Color */
+      --rose-light: #FCE4EC; /* Light Pink Background */
+      --text-dark: #222;    /* Main Text Color */
+      --text-light: #666;   /* Sub-text Color */
+      --bg-white: #fff;
+      --border-color: #f1d1dd;
+      --max-width: 980px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      color: var(--text-dark);
+      background-color: var(--bg-white);
+      line-height: 1.6;
+    }
+
+    a {
+      color: var(--rose);
+      text-decoration: none;
+    }
+    
+    a:hover {
+      text-decoration: underline;
+    }
+
+    header {
+      padding: 50px 20px 20px;
+      text-align: center;
+      border-bottom: 1px solid var(--border-color);
+      background: linear-gradient(180deg, var(--bg-white), #fff0);
+    }
+
+    .brand {
+      font-family: 'Playfair Display', serif;
+      font-size: 48px;
+      color: var(--rose);
+      letter-spacing: 0.5px;
+      margin: 0;
+    }
+
+    .tagline {
+      color: var(--text-light);
+      margin-top: 8px;
+    }
+
+    nav {
+      margin-top: 24px;
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: var(--bg-white);
+      border: 1px solid var(--border-color);
+      font-weight: 600;
+    }
+
+    main {
+      max-width: var(--max-width);
+      margin: 24px auto;
+      padding: 0 20px;
+    }
+
+    .section {
+      margin-bottom: 40px;
+    }
+    
+    .section h2 {
+      font-family: 'Playfair Display', serif;
+      color: var(--rose);
+      margin: 0 0 16px;
+      font-size: 32px;
+      text-align: center;
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 10px;
+    }
+    
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--bg-white);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+
+    .card h3 {
+      font-family: 'Playfair Display', serif;
+      margin: 0 0 8px;
+      color: var(--rose);
+    }
+    
+    footer {
+      margin: 40px 0 20px;
+      text-align: center;
+      color: var(--text-light);
+      font-size: 14px;
+    }
+
+    .center-text { text-align: center; }
+
+  </style>
+</head>
+<body>
+
+<header>
+  <h1 class="brand">Ishq</h1>
+  <p class="tagline">प्यार, शायरी, कहानियाँ और दिल की बातें</p>
+  <nav>
+    <a href="#shayari">शायरी</a>
+    <a href="#stories">कहानियाँ</a>
+    <a href="#contact">संपर्क</a>
+  </nav>
+</header>
+
+<main>
+  <!-- Shayari Section -->
+  <section id="shayari" class="section">
+    <h2>शायरी</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>तुम्हारा नाम</h3>
+        <p>हर दुआ में, हर ख्वाहिश में, तुम्हारा नाम ही आता है… बस इतना सा इश्क़ है तुमसे।</p>
+      </div>
+      <div class="card">
+        <h3>निगाहें</h3>
+        <p>तुम्हारी आँखों में जो चमक है, वही तो मेरी रातों का चाँद है, और मेरी सुबह की पहली किरण।</p>
+      </div>
+      <div class="card">
+        <h3>रिश्ता</h3>
+        <p>रिश्ते की परिभाषा बदल जाती है, जब मोहब्बत सच्ची और रूहानी हो जाती है।</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stories Section -->
+  <section id="stories" class="section">
+    <h2>छोटी कहानियाँ</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>पहली मुलाक़ात</h3>
+        <p>बस-स्टॉप की वो बरसात, और तुम्हारी मुस्कान… कहानी वहीं से शुरू हुई, और आज तक खत्म नहीं हुई।</p>
+      </div>
+      <div class="card">
+        <h3>खामोशी</h3>
+        <p>कभी-कभी सबसे ज़्यादा बातें खामोश नज़रों से होती हैं, जो लफ़्ज़ों में बयां नहीं हो सकतीं।</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section center-text">
+    <h2>संपर्क करें</h2>
+    <p>अगर आप कोई कहानी या शायरी भेजना चाहते हैं, तो हमें ईमेल करें।</p>
+    <p><a href="mailto:your-email@example.com">ishq.diary@email.com</a></p>
+  </section>
+</main>
+
+<footer>
+  <p>© <span id="year"></span> Ishq Diary • दिल से बनाया गया</p>
+</footer>
+
+<script>
+  // Automatically update the year in the footer
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
